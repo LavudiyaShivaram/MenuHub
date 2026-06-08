@@ -1,0 +1,78 @@
+# Build results
+bin/
+obj/
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+
+# Visual Studio
+.vs/
+.vscode/
+*.user
+*.suo
+*.sln.docstates
+*.VisualState.xml
+*.psess
+*.vsp
+
+# Build artifacts
+*.trx
+TestResults/
+
+# Dependencies
+packages/
+.nuget/
+
+# Roslyn cache directories
+.roslyn/
+
+# File-based project format
+*.sln
+.idsettings
+
+# User-specific files
+*.userprefs
+*.rsuser
+
+# Development
+appsettings.Development.json
+appsettings.*.Development.json
+launchSettings.json
+
+# Uploads and logs
+uploads/
+logs/
+*.log
+
+# OS-specific
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Visual Studio Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# NuGet
+*.nupkg
+*.nuspec
+
+# Git merge/rebase
+*.orig
+MERGE_HEAD
+MERGE_MSG
+MERGE_HEAD

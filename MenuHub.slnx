@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/MenuHub.Api/MenuHub.Api.csproj" />
+    <Project Path="src/MenuHub.Application/MenuHub.Application.csproj" />
+    <Project Path="src/MenuHub.Domain/MenuHub.Domain.csproj" />
+    <Project Path="src/MenuHub.Infrastructure/MenuHub.Infrastructure.csproj" />
+    <Project Path="src/MenuHub.Persistence/MenuHub.Persistence.csproj" />
+    <Project Path="src/MenuHub.Web/MenuHub.Web.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/MenuHub.IntegrationTests/MenuHub.IntegrationTests.csproj" />
+    <Project Path="tests/MenuHub.UnitTests/MenuHub.UnitTests.csproj" />
+  </Folder>
+</Solution>
